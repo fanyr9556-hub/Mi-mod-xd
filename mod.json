@@ -2,8 +2,8 @@
   "geode": "6.1.0",
   "gd": { "win": "2.2091", "android": "2.2091", "mac": "2.2091", "ios": "2.2091" },
   "version": "v1.1.0",
-  "id": "fernando.contador-sesion",
+  "id": "fanyr.pegar-codigo",
   "name": "Pegar Codigo",
-  "developer": "fernando",
+  "developer": "fanyr",
   "description": "Crea objetos en el editor a partir de un codigo."
 }
